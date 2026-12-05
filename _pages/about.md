@@ -19,7 +19,7 @@ redirect_from:
 
 我是24届的在读博士生，就读于哈尔滨工业大学，机器人技术与系统国家重点实验室，导师为[丁亮](https://homepage.hit.edu.cn/liangding?lang=zh)教授。
 
-主要研究方向为机器人强化学习，在足式机器人的机械设计与强化学习运动控制方面具有丰富的研究和工程经验。参与多项机器人领域工作，并担任 RA-L, T-ASE, IROS 等期刊会议审稿人。
+主要研究方向为机器人强化学习，在足式机器人的机械设计与强化学习运动控制方面具有丰富的研究和工程经验。参与多项机器人领域工作，并担任 RA-L, TIE, IROS 等期刊会议审稿人。
 
 # 📥 简历下载
 [![下载个人简历](https://img.shields.io/badge/📄_下载个人简历-0056D2?style=for-the-badge&logo=adobeacrobatreader)]({{ site.url }}/assets/resume_zzl.pdf)
@@ -99,10 +99,8 @@ Lei Ye, Haibo Gao, Peng Xu, **Zhelin Zhang**, Junqi Shan, Ao Zhang, Wei Zhang, R
 [**Bilibili**](https://www.bilibili.com/video/BV1obKVzaE6i/?spm_id_from=333.337.search-card.all.click&vd_source=5b426103b2291b2845953e669234f59b)
 [**抖音**](https://www.douyin.com/video/7519426876566195506)
 [**小红书**](http://xhslink.com/o/8NnW7omq6yw )
-
 </div>
 </div>
-
 
 # 🎖️ 竞赛奖项
 <span class='anchor' id='awards'></span>
